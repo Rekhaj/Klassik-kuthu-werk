@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Klassik and Kuthu Werk — Dance Studio Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav wrap">
+      <a class="brand" href="#top">Klassik &amp; Kuthu Werk</a>
+      <ul class="nav-links">
+        <li><a href="#repertoire">Repertoire</a></li>
+        <li><a href="#reels">Reels</a></li>
+        <li><a href="#calendar">Schedule</a></li>
+        <li><a href="#booking">Book a Class</a></li>
+      </ul>
+    </nav>
+
+    <div id="top" class="hero wrap">
+      <p class="eyebrow">Berlin · South Indian Semi-Classical Fusion</p>
+      <h1>Klassik and Kuthu Werk</h1>
+      <p class="lead">
+        Classical mudras, crisp footwork, and high-energy kuthu rhythm choreographed to
+        pop, indie, jazz, Latin, and Afro soundscapes.
+      </p>
+      <a class="btn" href="#booking">Book a Spot</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="repertoire" class="section">
+      <div class="section-head">
+        <h2>Choreography &amp; Music Fusions</h2>
+        <div class="filters" role="group" aria-label="Filter choreography by music style">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="pop-indie">Pop &amp; Indie</button>
+          <button class="filter-btn" data-filter="jazz-latin">Jazz &amp; Latin</button>
+          <button class="filter-btn" data-filter="afro">Afro</button>
+        </div>
+      </div>
+
+      <div class="grid">
+        <article class="card" data-style="pop-indie">
+          <img src="images/pop-indie.jpg" alt="South Indian semi-classical piece set to indie music" />
+          <div class="card-body">
+            <span class="tag">Pop &amp; Indie</span>
+            <h3>Soft Footsteps, Loud Hooks</h3>
+            <p>Lyrical hand gestures and fluid torso isolations shaped around alt-pop and indie vocals.</p>
+          </div>
+        </article>
+
+        <article class="card" data-style="jazz-latin">
+          <img src="images/jazz-latin.jpg" alt="Syncopated semi-classical and Latin fusion rehearsal" />
+          <div class="card-body">
+            <span class="tag">Jazz &amp; Latin</span>
+            <h3>Cross-Rhythm Lab</h3>
+            <p>Syncopated jazz phrasing and clave accents layered over intricate rhythmic footwork.</p>
+          </div>
+        </article>
+
+        <article class="card" data-style="afro">
+          <img src="images/afro-kuthu.jpg" alt="High-energy kuthu and Afro-inspired choreography" />
+          <div class="card-body">
+            <span class="tag">Afro</span>
+            <h3>Percussion &amp; Kuthu Pulse</h3>
+            <p>Grounded stances, sharp shoulder isolations, and celebratory kuthu energy on Afro percussion.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="reels" class="section">
+      <div class="section-head">
+        <h2>Instagram Clips</h2>
+        <a href="https://instagram.com" target="_blank" rel="noopener">
+          Follow @klassikandkuthuwerk
+        </a>
+      </div>
+
+      <div class="reel-grid">
+        <blockquote
+          class="instagram-media"
+          data-instgrm-permalink="https://instagram.com"
+          data-instgrm-version="14">
+          <a href="https://instagram.com" target="_blank" rel="noopener">
+            Watch Pop &amp; Indie semi-classical clip on Instagram
+          </a>
+        </blockquote>
+
+        <blockquote
+          class="instagram-media"
+          data-instgrm-permalink="https://instagram.com"
+          data-instgrm-version="14">
+          <a href="https://instagram.com" target="_blank" rel="noopener">
+            Watch Jazz &amp; Latin fusion clip on Instagram
+          </a>
+        </blockquote>
+
+        <blockquote
+          class="instagram-media"
+          data-instgrm-permalink="https://instagram.com"
+          data-instgrm-version="14">
+          <a href="https://instagram.com" target="_blank" rel="noopener">
+            Watch Kuthu &amp; Afro groove clip on Instagram
+          </a>
+        </blockquote>
+      </div>
+    </section>
+
+    <section id="calendar" class="section">
+      <div class="section-head">
+        <h2>Class Calendar</h2>
+        <div class="cal-controls">
+          <button type="button" class="filter-btn" id="prev-month" aria-label="Previous month">&larr;</button>
+          <strong id="month-label"></strong>
+          <button type="button" class="filter-btn" id="next-month" aria-label="Next month">&rarr;</button>
+        </div>
+      </div>
+
+      <div class="cal-weekdays" aria-hidden="true">
+        <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+      </div>
+      <div class="cal-grid" id="cal-grid"></div>
+
+      <div class="day-panel" id="day-panel">
+        <p class="muted">Select a highlighted date to view classes and jump straight to booking.</p>
+      </div>
+    </section>
+
+    <section id="booking" class="section">
+      <h2>Student Class Booking</h2>
+      <p class="muted">
+        Pick a session from the calendar above or fill in the form below to request a spot.
+      </p>
+
+      <form id="booking-form" class="booking-form">
+        <label>
+          Full name
+          <input type="text" name="name" required placeholder="Your name" />
+        </label>
+
+        <label>
+          Email address
+          <input type="email" name="email" required placeholder="you@example.com" />
+        </label>
+
+        <label>
+          Class &amp; date
+          <input type="text" id="selected-session" name="session" required placeholder="e.g. Tue 2026-12-15 · Semi-Classical × Pop &amp; Indie" />
+        </label>
+
+        <label>
+          Experience level
+          <select name="level">
+            <option value="Beginner / First time">Beginner / First time</option>
+            <option value="Open Level">Open Level</option>
+            <option value="Improver / Intermediate">Improver / Intermediate</option>
+          </select>
+        </label>
+
+        <label class="full-row">
+          Notes (optional)
+          <textarea name="notes" rows="3" placeholder="Questions, trial pass, or song requests"></textarea>
+        </label>
+
+        <div class="full-row form-actions">
+          <button type="submit" class="btn">Request Booking</button>
+          <span id="booking-status" class="muted" role="status"></span>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <p>&copy; <span id="year"></span> Klassik and Kuthu Werk</p>
+    <p class="legal-links">
+      <a href="#impressum">Impressum</a> ·
+      <a href="#datenschutz">Datenschutzerklärung</a>
+    </p>
+  </footer>
+
+  <script async src="https://instagram.com"></script>
+  <script src="script.js"></script>
+</body>
+</html>
